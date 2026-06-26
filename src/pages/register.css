@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+/* Full screen background */
+.register-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b0f0e, #0f2f2a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.register-card {
+  background-color: #0f1f1c;
+  width: 360px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Heading */
+.register-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2dd4bf; /* marine green */
+  letter-spacing: 1px;
+}
+
+/* Form */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Inputs */
+.register-form input {
+  background-color: #081312;
+  border: 1px solid #134e4a;
+  padding: 10px;
+  border-radius: 6px;
+  color: #ecfeff;
+  font-size: 14px;
+}
+
+.register-form input::placeholder {
+  color: #94a3b8;
+}
+
+.register-form input:focus {
+  outline: none;
+  border-color: #2dd4bf;
+}
+
+/* Button */
+.register-form button {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #2dd4bf;
+  color: #042f2e;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.register-form button:hover {
+  background-color: #14b8a6;
+}
+
+/* Footer */
+.register-footer {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: #cbd5f5;
+}
+
+.register-footer span {
+  color: #2dd4bf;
+  cursor: pointer;
+}
+
+.back-link {
+  color: #2dd4bf;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+.register-footer {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: #cbd5f5;
+}
+
+.register-footer span {
+  color: #2dd4bf;
+  cursor: pointer;
+}
+
+.register-footer span:hover {
+  text-decoration: underline;
+}

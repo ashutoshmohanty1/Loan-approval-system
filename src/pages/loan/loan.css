@@ -1,0 +1,73 @@
+.loan-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617, #022c22);
+  color: #ecfeff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.loan-card {
+  width: 420px;
+  background-color: #0f1f1c;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #134e4a;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.loan-card h2 {
+  text-align: center;
+  color: #2dd4bf;
+  margin-bottom: 20px;
+}
+
+.loan-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.loan-form label {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.loan-form input,
+.loan-form select {
+  background-color: #081312;
+  border: 1px solid #134e4a;
+  padding: 10px;
+  border-radius: 6px;
+  color: #ecfeff;
+}
+
+.loan-form input:focus,
+.loan-form select:focus {
+  outline: none;
+  border-color: #2dd4bf;
+}
+
+.loan-form button {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #2dd4bf;
+  color: #042f2e;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.loan-form button:hover {
+  background-color: #14b8a6;
+}
+
+.back-link {
+  color: #2dd4bf;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+.back-link:hover { text-decoration: underline; }
